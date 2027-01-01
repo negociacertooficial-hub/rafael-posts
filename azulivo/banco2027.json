@@ -1,0 +1,3593 @@
+{
+"regras": "Mascote: arara azul chamada Azulivo (nunca Zuli), estilo flat 2D vetorial: corpo e cabeça redondos azuis com leve degradê, olho grande branco com pupila azul-escura, bico curto azul-marinho quase preto, asa azul com a parte de baixo amarela, cauda longa e fina azul com detalhe verde-água. Legenda: 1ª linha 'Siga @azulivo.app', depois pergunta curta e 'Comenta AZUL que eu te mando o link.' com 🦜. Sem hashtags. Sem promessa de resultado, valores em algarismos.",
+"dias": [
+{
+"data": "2027-01-02",
+"frase": {
+"tema": "Frase: limite não é salário",
+"roteiro": "REEL IA CURTO · ~8s\nIMAGEM: cartão de crédito brilhando como ouro e, atrás dele, uma sombra de corrente.\nTEXTO NA TELA: \"O banco te deu limite. Não te deu dinheiro.\"\nLEGENDA:\nSiga @azulivo.app\nLimite não é salário. Comenta AZUL e organize o seu mês. 🦜"
+}
+},
+{
+"data": "2027-01-03",
+"frase": {
+"tema": "Frase: escolha seu perfil",
+"roteiro": "REEL IA CURTO · ~9s\nIMAGEM: 3 portas lado a lado: \"GASTADOR\", \"POUPADOR\", \"INVESTIDOR\", o Azulivo no meio.\nTEXTO NA TELA: \"Escolha a sua porta. E encare o que ela diz sobre você.\"\nLEGENDA:\nSiga @azulivo.app\nQual é o seu perfil? Responde nos comentários. E comenta AZUL pra receber o link. 🦜"
+}
+},
+{
+"data": "2027-01-04",
+"frase": {
+"tema": "Frase: guarde primeiro",
+"roteiro": "REEL IA CURTO · ~8s\nIMAGEM: um cofre se fechando sozinho no dia do pagamento, com o Azulivo em cima.\nTEXTO NA TELA: \"Não guarde o que sobra. Gaste o que sobra depois de guardar.\"\nLEGENDA:\nSiga @azulivo.app\nComenta AZUL e comece a sua reserva com o Azulivo. 🦜"
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-05",
+"frase": {
+"tema": "Frase: a fatura de hoje",
+"roteiro": "REEL IA CURTO · ~8s\nIMAGEM: uma fatura chegando como uma carta escura, o Azulivo segurando um relógio.\nTEXTO NA TELA: \"A fatura de hoje é a escolha de 30 dias atrás.\"\nLEGENDA:\nSiga @azulivo.app\nComenta AZUL e veja seus gastos antes da fatura chegar. 🦜"
+},
+"historia": {
+"tema": "História: o salário caiu na sexta e acabou na segunda",
+"roteiro": "REEL IA HISTÓRIA · ~55s\nCENA 1 (sexta, rua iluminada) · LUCAS: \"Caiu o salário! Hoje é por minha conta!\"\nCENA 2 (bar, rodada de bebidas) · ZULI (narrador): \"Lá vai ele. Diz que o dinheiro nunca dá, mas na sexta sempre dá um jeito.\"\nCENA 3 (sábado, delivery chegando, app de compras aberto) · AZULIVO: \"No sábado, delivery. Uma comprinha que estava em promoção.\"\nCENA 4 (segunda, Lucas olhando o saldo, assustado) · LUCAS: \"Como assim, sobrou isso? Eu recebi na sexta!\"\nCENA 5 (o Azulivo pousa na mesa) · AZULIVO: \"Você não tem um problema de salário. Você tem um problema de não saber pra onde ele vai.\"\nCENA 6 (Lucas no WhatsApp mandando um áudio) · LUCAS: \"Gastei 40 no almoço.\" · AZULIVO: \"Anotado. Comida: 40.\"\nCENA 7 (tela com os gastos do mês por categoria) · AZULIVO: \"Quando você vê, você decide.\"\nCENA 8 (placa preta: 1 MÊS DEPOIS)\nCENA 9 (Lucas transferindo dinheiro pra uma conta guardada, sorrindo) · LUCAS: \"Primeira vez que sobra dinheiro no fim do mês.\"\nCENA 10 (Azulivo olhando pra câmera) · AZULIVO: \"Todo mundo começa o mês motivado. Sem controle, ninguém termina. Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nO salário não acaba. Ele vai embora sem você ver.\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+}
+},
+{
+"data": "2027-01-06",
+"frase": {
+"tema": "Frase: quem não anota",
+"roteiro": "REEL IA CURTO · ~8s\nIMAGEM: notas de dinheiro voando por uma janela, o Azulivo tentando pegar.\nTEXTO NA TELA: \"Quem não anota, não sabe pra onde vai o dinheiro.\"\nLEGENDA:\nSiga @azulivo.app\nAnote em 5 segundos, por mensagem. Comenta AZUL pra receber o link. 🦜"
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-07",
+"frase": {
+"tema": "Frase: 5 minutos por dia",
+"roteiro": "REEL IA CURTO · ~8s\nIMAGEM: um relógio marcando 5 minutos e o Azulivo de óculos olhando um gráfico azul.\nTEXTO NA TELA: \"5 minutos por dia separam quem vive no vermelho de quem vive no azul.\"\nLEGENDA:\nSiga @azulivo.app\nComenta AZUL e teste 7 dias. 🦜"
+}
+},
+{
+"data": "2027-01-08",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "História: ele pagava o mínimo e achava que estava em dia",
+"roteiro": "REEL IA HISTÓRIA · ~55s\nCENA 1 (Marcos tranquilo no sofá, pagando a fatura no app) · MARCOS: \"Paguei o mínimo. Tô em dia.\"\nCENA 2 (fatura do mês seguinte, maior) · AZULIVO: \"Em dia com o banco. Atrasado com a própria vida.\"\nCENA 3 (meses passando no calendário, valor subindo) · AZULIVO: \"O mínimo cobre os juros. A dívida continua lá.\"\nCENA 4 (Marcos no trabalho, preocupado) · MARCOS: \"Eu pago todo mês e a dívida só cresce.\"\nCENA 5 (o Azulivo aparece no ombro dele) · AZULIVO: \"Para de usar o cartão. Anota cada gasto. E descobre quanto você usou de verdade.\"\nCENA 6 (Marcos mandando foto da fatura no WhatsApp) · AZULIVO: \"Juros deste mês: 380 reais.\"\nCENA 7 (Marcos sério, cortando o cartão do dia a dia) · MARCOS: \"Chega.\"\nCENA 8 (placa preta: 6 MESES DEPOIS)\nCENA 9 (Marcos com a fatura zerada, aliviado) · MARCOS: \"Primeira fatura zerada em 2 anos.\"\nCENA 10 · AZULIVO: \"Pagar o mínimo não é controle. É adiamento. Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nPagar o mínimo não é estar em dia.\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-09",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-10",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-11",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-12",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "História: as 12 parcelas pequenas que viraram um salário inteiro",
+"roteiro": "REEL IA HISTÓRIA · ~55s\nCENA 1 (Ana comprando no celular) · ANA: \"Só 89 em 10 vezes. Cabe.\"\nCENA 2 (Ana em outra loja) · ANA: \"120 em 12 vezes. Cabe também.\"\nCENA 3 (várias notificações de parcelas na tela) · AZULIVO: \"Cada uma cabe. Juntas, não.\"\nCENA 4 (dia do pagamento, Ana com a fatura na mão) · ANA: \"Como a minha fatura deu 2.400?\"\nCENA 5 (o Azulivo pousa na mesa) · AZULIVO: \"Você não comprou nada grande. Você comprou muitas coisas pequenas por muito tempo.\"\nCENA 6 (Ana perguntando ao Azulivo no WhatsApp) · ANA: \"Quanto eu tenho de parcela?\" · AZULIVO: \"12 parcelas. 1.430 por mês até agosto.\"\nCENA 7 (Ana desinstalando um app de compras) · ANA: \"Nenhuma parcela nova até terminar essas.\"\nCENA 8 (placa preta: 8 MESES DEPOIS)\nCENA 9 (Ana com a fatura leve, comprando à vista) · ANA: \"Agora eu compro quando tenho.\"\nCENA 10 · AZULIVO: \"Parcela pequena também pesa. Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nParcela pequena também pesa.\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+}
+},
+{
+"data": "2027-01-13",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-14",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-15",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "História: o imprevisto que virou dívida no cartão",
+"roteiro": "REEL IA HISTÓRIA · ~55s\nCENA 1 (Paulo dirigindo, pneu fura) · PAULO: \"Era só o que faltava.\"\nCENA 2 (borracharia) · BORRACHEIRO: \"Dá 600 o par.\"\nCENA 3 (Paulo olhando o saldo: 85 reais) · AZULIVO: \"Sem reserva, todo imprevisto vira dívida.\"\nCENA 4 (Paulo passando o cartão em 6 vezes) · AZULIVO: \"E a dívida de hoje vira o aperto dos próximos 6 meses.\"\nCENA 5 (o Azulivo aparece no painel do carro) · AZULIVO: \"Você não precisa de muito. Precisa começar.\"\nCENA 6 (Paulo programando uma transferência de 50 reais por semana) · AZULIVO: \"50 por semana. Toda sexta. Automático.\"\nCENA 7 (o Azulivo lembrando no WhatsApp) · AZULIVO: \"Sua reserva chegou a 600.\"\nCENA 8 (placa preta: 4 MESES DEPOIS)\nCENA 9 (Paulo com outro problema no carro, tranquilo, pagando à vista) · PAULO: \"Dessa vez não foi pro cartão.\"\nCENA 10 · AZULIVO: \"Reserva é o que impede o próximo imprevisto de virar dívida. Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nSem reserva, todo imprevisto vira dívida.\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-16",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-17",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-18",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-19",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "História: dois amigos, o mesmo salário, vidas diferentes",
+"roteiro": "REEL IA HISTÓRIA · ~55s\nCENA 1 (dois amigos recebendo o mesmo salário, tela dividida) · AZULIVO: \"Mesmo salário. Mesma idade. Mesmo bairro.\"\nCENA 2 (João comprando celular novo parcelado) · JOÃO: \"Esse ano eu mereço.\"\nCENA 3 (Pedro anotando um gasto no WhatsApp) · PEDRO: \"Mercado, 230.\"\nCENA 4 (João no rotativo, preocupado) · AZULIVO: \"Um vive o mês. O outro planeja o ano.\"\nCENA 5 (Pedro transferindo pra reserva) · AZULIVO: \"A diferença não é o salário. É saber pra onde ele vai.\"\nCENA 6 (placa preta: 1 ANO DEPOIS)\nCENA 7 (João devendo em 3 cartões) · JOÃO: \"Não sei como chegou nisso.\"\nCENA 8 (Pedro com a reserva completa, viajando à vista) · PEDRO: \"Nunca ganhei mais. Só passei a saber onde gastava.\"\nCENA 9 · AZULIVO: \"Qual dos dois é você hoje? Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nO mesmo salário, vidas diferentes.\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+}
+},
+{
+"data": "2027-01-20",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-21",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-22",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "História: o app de delivery que comia o salário",
+"roteiro": "REEL IA HISTÓRIA · ~50s\nCENA 1 (Bia cansada, pedindo delivery) · BIA: \"Hoje não tenho energia pra cozinhar.\"\nCENA 2 (a mesma cena repetida em vários dias) · AZULIVO: \"Hoje. Ontem. Anteontem.\"\nCENA 3 (Bia perguntando ao Azulivo no WhatsApp) · BIA: \"Quanto eu gastei com delivery esse mês?\" · AZULIVO: \"870 reais.\"\nCENA 4 (Bia chocada) · BIA: \"Isso é quase o meu aluguel!\"\nCENA 5 (o Azulivo na cozinha) · AZULIVO: \"Não é proibir. É decidir. Delivery 2 vezes por semana, não 7.\"\nCENA 6 (Bia cozinhando no domingo pra semana) · BIA: \"Marmitas prontas.\"\nCENA 7 (placa preta: 1 MÊS DEPOIS)\nCENA 8 (Bia vendo 600 reais guardados) · BIA: \"Sobrou 600 e eu nem senti.\"\nCENA 9 · AZULIVO: \"Você só muda o que você enxerga. Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nVocê sabe quanto gastou de delivery este mês?\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-23",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-24",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-25",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-26",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "História: ela recebeu aumento e ficou mais endividada",
+"roteiro": "REEL IA HISTÓRIA · ~55s\nCENA 1 (Carla recebendo a notícia do aumento) · CARLA: \"Aumento de 1.000 reais!\"\nCENA 2 (Carla trocando de celular, carro e apartamento) · AZULIVO: \"Celular novo. Carro novo. Apartamento maior.\"\nCENA 3 (3 meses depois, a fatura maior que antes) · AZULIVO: \"O aumento acabou em 3 meses. As parcelas ficaram.\"\nCENA 4 (Carla preocupada à noite) · CARLA: \"Eu ganho mais e devo mais. Como?\"\nCENA 5 (o Azulivo aparece) · AZULIVO: \"Quando o padrão de vida corre na frente do salário, todo dinheiro a mais vira problema.\"\nCENA 6 (Carla dividindo o próximo aumento no WhatsApp com o Azulivo) · AZULIVO: \"Uma parte pra dívida, uma pra reserva, o resto pra viver melhor.\"\nCENA 7 (placa preta: 1 ANO DEPOIS)\nCENA 8 (Carla sem dívidas, com reserva) · CARLA: \"Agora o aumento melhora a minha vida.\"\nCENA 9 · AZULIVO: \"Seu último aumento melhorou sua vida ou aumentou sua dívida? Comenta AZUL que eu te mando o link.\"\nLEGENDA:\nSiga @azulivo.app\nSeu aumento melhorou sua vida ou aumentou sua dívida?\nComenta AZUL que eu te mando o link do Azulivo. 🦜"
+}
+},
+{
+"data": "2027-01-27",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-28",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-29",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "O limite novo que virou armadilha",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-30",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-01-31",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-01",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-02",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "Quem guarda primeiro e quem espera sobrar: 1 ano depois",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-03",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-04",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-05",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O app de delivery que comia o salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-06",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-07",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-08",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-09",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A conta de luz esquecida e a multa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-10",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-11",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-12",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "O 13º que sumiu em uma semana",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-13",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-14",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-15",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-16",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele emprestou o nome pro primo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-17",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-18",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-19",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A Black Friday que durou 10 meses na fatura",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-20",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-21",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-22",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-23",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "O dia em que ela anotou todos os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-24",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-25",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-26",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Material escolar, IPVA e a fatura de fevereiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-27",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-02-28",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-01",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-02",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Dois amigos, o mesmo salário, vidas diferentes",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-03",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-04",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-05",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "A promoção relâmpago e o arrependimento",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-06",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-07",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-08",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-09",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cheque especial que entrava sem ele ver",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-10",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-11",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-12",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela começou a reserva com 50 reais",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-13",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-14",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-15",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-16",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O salário caiu na sexta e acabou na segunda",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-17",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-18",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-19",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele pagava o mínimo e achava que estava em dia",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-20",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-21",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-22",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-23",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "As 12 parcelas pequenas que viraram um salário inteiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-24",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-25",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-26",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cafezinho de todo dia e a viagem que nunca saiu",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-27",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-28",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-29",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-30",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela recebeu aumento e ficou mais endividada",
+"roteiro": ""
+}
+},
+{
+"data": "2027-03-31",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-01",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-02",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "O imprevisto que virou dívida no cartão",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-03",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-04",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-05",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-06",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O casal que brigava por dinheiro todo mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-07",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-08",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-09",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "O limite novo que virou armadilha",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-10",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-11",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-12",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-13",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "Quem guarda primeiro e quem espera sobrar: 1 ano depois",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-14",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-15",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-16",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O app de delivery que comia o salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-17",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-18",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-19",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-20",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A conta de luz esquecida e a multa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-21",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-22",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-23",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "O 13º que sumiu em uma semana",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-24",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-25",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-26",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-27",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele emprestou o nome pro primo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-28",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-29",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-04-30",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A Black Friday que durou 10 meses na fatura",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-01",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-02",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-03",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-04",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "O dia em que ela anotou todos os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-05",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-06",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-07",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Material escolar, IPVA e a fatura de fevereiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-08",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-09",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-10",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-11",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Dois amigos, o mesmo salário, vidas diferentes",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-12",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-13",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-14",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "A promoção relâmpago e o arrependimento",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-15",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-16",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-17",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-18",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cheque especial que entrava sem ele ver",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-19",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-20",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-21",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela começou a reserva com 50 reais",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-22",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-23",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-24",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-25",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O salário caiu na sexta e acabou na segunda",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-26",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-27",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-28",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele pagava o mínimo e achava que estava em dia",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-29",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-30",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-05-31",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-01",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "As 12 parcelas pequenas que viraram um salário inteiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-02",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-03",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-04",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cafezinho de todo dia e a viagem que nunca saiu",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-05",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-06",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-07",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-08",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela recebeu aumento e ficou mais endividada",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-09",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-10",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-11",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "O imprevisto que virou dívida no cartão",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-12",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-13",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-14",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-15",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O casal que brigava por dinheiro todo mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-16",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-17",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-18",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "O limite novo que virou armadilha",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-19",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-20",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-21",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-22",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "Quem guarda primeiro e quem espera sobrar: 1 ano depois",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-23",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-24",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-25",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O app de delivery que comia o salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-26",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-27",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-28",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-29",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A conta de luz esquecida e a multa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-06-30",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-01",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-02",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "O 13º que sumiu em uma semana",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-03",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-04",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-05",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-06",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele emprestou o nome pro primo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-07",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-08",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-09",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A Black Friday que durou 10 meses na fatura",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-10",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-11",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-12",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-13",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "O dia em que ela anotou todos os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-14",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-15",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-16",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Material escolar, IPVA e a fatura de fevereiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-17",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-18",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-19",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-20",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Dois amigos, o mesmo salário, vidas diferentes",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-21",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-22",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-23",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "A promoção relâmpago e o arrependimento",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-24",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-25",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-26",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-27",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cheque especial que entrava sem ele ver",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-28",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-29",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-30",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela começou a reserva com 50 reais",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-07-31",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-01",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-02",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-03",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O salário caiu na sexta e acabou na segunda",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-04",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-05",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-06",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele pagava o mínimo e achava que estava em dia",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-07",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-08",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-09",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-10",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "As 12 parcelas pequenas que viraram um salário inteiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-11",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-12",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-13",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cafezinho de todo dia e a viagem que nunca saiu",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-14",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-15",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-16",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-17",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela recebeu aumento e ficou mais endividada",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-18",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-19",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-20",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "O imprevisto que virou dívida no cartão",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-21",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-22",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-23",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-24",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O casal que brigava por dinheiro todo mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-25",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-26",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-27",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "O limite novo que virou armadilha",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-28",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-29",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-30",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-08-31",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "Quem guarda primeiro e quem espera sobrar: 1 ano depois",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-01",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-02",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-03",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O app de delivery que comia o salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-04",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-05",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-06",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-07",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A conta de luz esquecida e a multa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-08",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-09",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-10",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "O 13º que sumiu em uma semana",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-11",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-12",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-13",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-14",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele emprestou o nome pro primo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-15",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-16",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-17",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A Black Friday que durou 10 meses na fatura",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-18",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-19",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-20",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-21",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "O dia em que ela anotou todos os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-22",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-23",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-24",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Material escolar, IPVA e a fatura de fevereiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-25",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-26",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-27",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-28",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Dois amigos, o mesmo salário, vidas diferentes",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-29",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-09-30",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-01",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "A promoção relâmpago e o arrependimento",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-02",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-03",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-04",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-05",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cheque especial que entrava sem ele ver",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-06",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-07",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-08",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela começou a reserva com 50 reais",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-09",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-10",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-11",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-12",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O salário caiu na sexta e acabou na segunda",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-13",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-14",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-15",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele pagava o mínimo e achava que estava em dia",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-16",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-17",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-18",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-19",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "As 12 parcelas pequenas que viraram um salário inteiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-20",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-21",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-22",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cafezinho de todo dia e a viagem que nunca saiu",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-23",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-24",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-25",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-26",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela recebeu aumento e ficou mais endividada",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-27",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-28",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-29",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "O imprevisto que virou dívida no cartão",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-30",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-10-31",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-01",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-02",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O casal que brigava por dinheiro todo mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-03",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-04",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-05",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"historia": {
+"tema": "O limite novo que virou armadilha",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-06",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-07",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-08",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-09",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "Quem guarda primeiro e quem espera sobrar: 1 ano depois",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-10",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-11",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-12",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"historia": {
+"tema": "O app de delivery que comia o salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-13",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-14",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-15",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-16",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A conta de luz esquecida e a multa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-17",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-18",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-19",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"historia": {
+"tema": "O 13º que sumiu em uma semana",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-20",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-21",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-22",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-23",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele emprestou o nome pro primo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-24",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-25",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-26",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"historia": {
+"tema": "A Black Friday que durou 10 meses na fatura",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-27",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-28",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-29",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-11-30",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "O dia em que ela anotou todos os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-01",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-02",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-03",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"historia": {
+"tema": "Material escolar, IPVA e a fatura de fevereiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-04",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-05",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-06",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-07",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Dois amigos, o mesmo salário, vidas diferentes",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-08",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-09",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-10",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"historia": {
+"tema": "A promoção relâmpago e o arrependimento",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-11",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-12",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-13",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-14",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cheque especial que entrava sem ele ver",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-15",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Como o Azulivo funciona em 4 passos",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-16",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-17",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ela começou a reserva com 50 reais",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Gastos fixos x variáveis",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-18",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-19",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-20",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Metas pequenas que dão certo",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-21",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O salário caiu na sexta e acabou na segunda",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-22",
+"frase": {
+"tema": "Seu dinheiro precisa de um plano",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Viva no azul: orçamento em 4 caixinhas",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-23",
+"frase": {
+"tema": "Escolha seu perfil: gastador, poupador ou investidor?",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-24",
+"frase": {
+"tema": "2027 é o ano de viver no azul",
+"roteiro": ""
+},
+"historia": {
+"tema": "Ele pagava o mínimo e achava que estava em dia",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Desafio 30 dias no azul",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-25",
+"frase": {
+"tema": "Quem controla 5 minutos por dia não vive no vermelho",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-26",
+"frase": {
+"tema": "Promoção só é economia se você já ia comprar",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-27",
+"frase": {
+"tema": "Quem não anota, não sabe pra onde vai o dinheiro",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Onde o dinheiro some",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-28",
+"frase": {
+"tema": "Limite não é salário",
+"roteiro": ""
+},
+"historia": {
+"tema": "As 12 parcelas pequenas que viraram um salário inteiro",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-29",
+"frase": {
+"tema": "Parcela pequena também pesa",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "5 lembretes que salvam seu mês",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-30",
+"frase": {
+"tema": "Guarde primeiro, gaste o que sobra",
+"roteiro": ""
+}
+},
+{
+"data": "2027-12-31",
+"frase": {
+"tema": "A fatura de hoje é a escolha de 30 dias atrás",
+"roteiro": ""
+},
+"historia": {
+"tema": "O cafezinho de todo dia e a viagem que nunca saiu",
+"roteiro": ""
+},
+"carrossel": {
+"tema": "Antes e depois de controlar os gastos",
+"roteiro": ""
+}
+}
+]
+}
